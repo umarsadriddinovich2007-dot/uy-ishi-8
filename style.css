@@ -1,0 +1,92 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    height: 90px;
+    display: flex;
+    padding: 20px;
+    padding-top: 10px;
+}
+
+.btn{
+    width: 120px;
+height: 46px;
+border-radius: 4px;
+color: white;
+}
+
+
+button{
+    background: none;
+}
+.btn:hover{
+    background-color: blue;
+}
+
+body{
+ background-image: url(./IMAGE.png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.wrapper{
+    text-decoration: none;
+    padding-top: 10px;
+}
+.wrapper-title{
+  display: flex;
+  justify-content: flex-end;
+ 
+}
+
+.ul-navbar{
+ padding-top: 10px;
+display: flex;
+list-style: none;
+gap: 60px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.ota{
+    text-align: center;
+    padding-top: 150px;
+    color: white;
+ 
+}
+
+.ota-btn{
+    background: transparent;
+    border: 1px solid white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.ota-btn:hover{
+    background-color: rgb(47, 47, 152);
+}
+.h1{
+    padding: 16px;
+    font-size: 70px;
+}
+.p2{
+     padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
